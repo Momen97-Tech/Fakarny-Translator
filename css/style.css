@@ -1,14 +1,14 @@
 :root {
-    --primary-color: #4b7bec;
-    --primary-hover: #3a64b1;
-    --bg-light: #f7f9fc;
-    --bg-dark: #2c3e50;
+    --primary-color: #5b7bf7;
+    --primary-hover: #4663e0;
+    --bg-light: #f4f6fd;
+    --bg-dark: #0f1220;
     --card-light: #ffffff;
-    --card-dark: #34495e;
-    --text-light: #222;
-    --text-dark: #ecf0f1;
-    --border-color-light: #dcdcdc;
-    --border-color-dark: #555;
+    --card-dark: #181c2f;
+    --text-light: #1f2437;
+    --text-dark: #e6e9f5;
+    --border-color-light: #e3e7f5;
+    --border-color-dark: #262b45;
     --font-family: 'Verdana', sans-serif;
     --general-font: 'Segoe UI', Tahoma, Geneva, sans-serif;
     --sidebar-width: 280px;
@@ -158,7 +158,7 @@ body.dark #sidebar {
   display: block;
   width: 100%;
   margin-bottom: 14px;
-  background: #4b7bec;
+  background: var(--primary-color);
   color: white;
   border: none;
   border-radius: 8px;
@@ -171,7 +171,7 @@ body.dark #sidebar {
 }
 
 #closeSidebarBtn:hover {
-  background: #3a64b1;
+  background: var(--primary-hover);
   transform: translateY(-1px);
 }
 
@@ -195,8 +195,8 @@ body.dark #sidebar {
   flex: 1;
   min-width: 0;
   background: var(--card-light);
-  border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   padding: 20px;
   padding-bottom: 48px;
   position: relative;
@@ -349,7 +349,7 @@ body.dark .word-list div.word-row {
 }
 
 .session-item:hover {
-  outline: #4b7bec 2px solid;
+  outline: var(--primary-color) 2px solid;
   border-radius: 8px;
 }
 
@@ -434,8 +434,8 @@ body.dark .search-highlight {
 /* ===== CARDS FOR ABOUT & PRIVACY ===== */
 .about-card, .policy-card {
   background: var(--card-light);
-  border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   padding: 24px clamp(16px, 4vw, 32px);
   margin: 0 auto 24px auto;
   max-width: 800px;
@@ -485,8 +485,8 @@ body.dark .feature-item {
 /* ===== QUIZ SECTION ===== */
 #sessionSelector {
   background: var(--card-light);
-  border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   padding: 24px;
   margin-bottom: 20px;
 }
@@ -529,8 +529,8 @@ body.dark #sessionSelect {
 
 #quizCard {
   background: var(--card-light);
-  border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   padding: 30px;
   margin-bottom: 20px;
   text-align: center;
@@ -711,8 +711,8 @@ body.dark .stat-box {
 #resultScreen {
   display: none;
   background: var(--card-light);
-  border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
   padding: 40px 30px;
   text-align: center;
 }
@@ -874,4 +874,15 @@ body.dark #resultScreen {
   #main {
     padding: 10px 8%;
   }
+}
+
+/* ===== DARK: حد رفيع للبطاقات ===== */
+body.dark .translator-box,
+body.dark .about-card,
+body.dark .policy-card,
+body.dark #sessionSelector,
+body.dark #quizCard,
+body.dark #resultScreen,
+body.dark .word-list div.word-row {
+  border: 1px solid var(--border-color-dark);
 }
